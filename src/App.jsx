@@ -25,45 +25,6 @@ import {
 const LOCAL_STORAGE_KEY = 'unique_costumes_crm_clients';
 const AUTH_STORAGE_KEY = 'unique_costumes_crm_auth';
 
-// Premium Mock Data
-const DEFAULT_CLIENTS = [
-  {
-    id: 'client-1',
-    name: 'Alex Mercer',
-    mobile: '+91 98765 43210',
-    email: 'alex.mercer@gmail.com',
-    costumes: [
-      { name: 'Steampunk Aristocrat Suit', quantity: 1 },
-      { name: 'Gothic Leather Trenchcoat', quantity: 2 }
-    ],
-    paymentStatus: 'Paid',
-    createdAt: new Date(Date.now() - 3 * 24 * 60 * 60 * 1000).toISOString()
-  },
-  {
-    id: 'client-2',
-    name: 'Selena Kyle',
-    mobile: '+91 87654 32109',
-    email: 'selena.kyle@wayne.corp',
-    costumes: [
-      { name: 'Midnight Panther Bodysuit', quantity: 1 }
-    ],
-    paymentStatus: 'Not paid',
-    createdAt: new Date(Date.now() - 1 * 24 * 60 * 60 * 1000).toISOString()
-  },
-  {
-    id: 'client-3',
-    name: 'Bruce Wayne',
-    mobile: '+91 76543 21098',
-    email: 'bruce.wayne@wayne.corp',
-    costumes: [
-      { name: 'Dark Crusader Cape', quantity: 1 },
-      { name: 'Tactical Kevlar Cowl', quantity: 4 }
-    ],
-    paymentStatus: 'Paid',
-    createdAt: new Date(Date.now() - 5 * 24 * 60 * 60 * 1000).toISOString()
-  }
-];
-
 function App() {
   // Authentication State
   const [isAuthenticated, setIsAuthenticated] = useState(() => {
@@ -83,7 +44,7 @@ function App() {
         console.error('Failed to parse local storage', e);
       }
     }
-    return DEFAULT_CLIENTS;
+    return [];
   });
 
   // Sidebar Tabs State
