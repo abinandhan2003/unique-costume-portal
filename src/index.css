@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Nunito", sans-serif;
+  --color-gold-50: #fefcf3;
+  --color-gold-100: #fbf7db;
+  --color-gold-200: #f6eda9;
+  --color-gold-300: #eeda6c;
+  --color-gold-400: #e3bd35;
+  --color-gold-500: #cca01d;
+  --color-gold-600: #a77c15;
+  --color-gold-700: #805b13;
+  --color-gold-800: #654613;
+  --color-gold-900: #543a13;
+  --color-gold-950: #312007;
+}
+
+/* Custom scrollbar and select focus rules for premium feel */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #000000; /* bg-black */
+}
+::-webkit-scrollbar-thumb {
+  background: #262626; /* bg-neutral-800 */
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #cca01d; /* gold-500 */
+}
+
+/* Custom selection */
+::selection {
+  background-color: #cca01d;
+  color: #000000;
+}
+
+/* Prevent horizontal overflow and white body gaps on mobile view */
+html,
+body,
+#root {
+  background-color: #000000;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+}
